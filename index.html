@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anvic - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo">Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="hero-container">
+            <div class="hero-image">
+                <img src="images/1x1.png" alt="Anvic's Photo" id="profile-image">
+            </div>
+            <div class="hero-content">
+                <h1>Welcome to My Portfolio</h1>
+                <a href="#projects" class="btn">View My Work</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Hi! I'm Anvic. I'm a 4th-year Computer Science student at FEU Alabang who enjoys the challenge of transforming concepts into tangible solutions. I'm deeply passionate about coding foundations and theories—tackling both simple and complex challenges—and I use that knowledge to explore my other interests, including meticulous UI/UX design and immersive Game Development. Ultimately, my goal is to build practical software and concepts that will be real-world solutions to real-world problems.</p>
+        </div>
+    </section>
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects I Worked On</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <h3>ThrowAway</h3>
+                    <p>A smart waste segregation system utilizing CNN and YOLOv8 for real-time object classification and detection, successfully integrated into a custom conveyor belt mechanism.</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+                <div class="project-card">
+                    <h3>Bookbound</h3>
+                    <p>A conceptualized and prototyped a subscription-based platform designed to promote local literature and academic resources, emphasizing accessibility and seamless UI/UX design.</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+                <div class="project-card">
+                    <h3>Hysteria</h3>
+                    <p>A mobile game developed in Unity featuring procedural level generation powered by the Fisher-Yates algorithm, focused on optimized performance and efficient entity randomization.</p>
+                    <a href="#" class="btn">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="throwaway-details" class="project-details">
+        <div class="container">
+            <div class="project-content">
+                <div class="project-info">
+                    <h3>ThrowAway - Smart Waste Segregation System</h3>
+                    <p><strong>Overview:</strong> A smart waste segregation system utilizing CNN and YOLOv8 for real-time object classification and detection, successfully integrated into a custom conveyor belt mechanism.</p>
+                    <p><strong>Technologies Used:</strong> Python, PyTorch, YOLOv8, Arduino</p>
+                    <p><strong>Key Features:</strong> Real-time waste classification, Automated sorting mechanism, High accuracy classification</p>
+                    <p><strong>Challenges:</strong> Implementing a waste segregation system into a conveyor belt</p>
+                    <a href="#projects" class="btn back-to-projects">Back to Projects</a>
+                </div>
+                <div class="project-media">
+                    <h3>Project Media</h3>
+                    <div class="image-grid">
+                        <img src="images/Dashboard.png" alt="Main Dashboard" id="maindashboard-image">
+                        <img src="images/CNN Training.png" alt="CNN Training" id="cnntraining-image">
+                        <img src="images/Live Dashboard.png" alt="Live Dashboard" id="livedashboard-image">
+                        <img src="images/Working.png" alt="Working" id="working-image">
+                    </div>
+                    <p><a href="https://www.youtube.com/watch?v=jDZmFPpwzVI" target="_blank" class="btn">Watch the ThrowAway Project Video</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="bookbound-details" class="project-details">
+        <div class="container">
+            <div class="project-content">
+                <div class="project-info">
+                    <h3>Bookbound - Subscription-Based Platform</h3>
+                    <p><strong>Overview:</strong> A conceptualized and prototyped a subscription-based platform designed to promote local literature and academic resources, emphasizing accessibility and seamless UI/UX design.</p>
+                    <p><strong>Technologies Used:</strong> Figma</p>
+                    <p><strong>Key Features:</strong> Subscription management, Local content promotion, User-friendly interface</p>
+                    <p><strong>Challenges:</strong> Designing intuitive UI/UX, Implementing payment integration</p>
+                    <a href="#projects" class="btn back-to-projects">Back to Projects</a>
+                </div>
+                <div class="project-media">
+                    <h3>Project Media</h3>
+                    <div class="image-grid">
+                        <img src="images/Bookbound Main Menu.png" alt="Main Menu" id="mainmenu-image">
+                        <img src="images/Academic.png" alt="Acads" id="academic-image">
+                        <img src="images/Local Lit.png" alt="Local Lit" id="locallit-image">
+                        <img src="images/Audiobook Feature.png" alt="Audio" id="audiobook-image">
+                    </div>
+                    <p><a href="https://www.youtube.com/watch?v=Rm9r76j5BZU" target="_blank" class="btn">Watch the Bookbound Project Video</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hysteria-details" class="project-details">
+        <div class="container">
+            <div class="project-content">
+                <div class="project-info">
+                    <h3>Hysteria - Mobile Game</h3>
+                    <p><strong>Overview:</strong> A mobile game developed in Unity featuring procedural level generation powered by the Fisher-Yates algorithm, focused on optimized performance and efficient entity randomization.</p>
+                    <p><strong>Technologies Used:</strong> Unity, C#, Fisher-Yates Algorithm</p>
+                    <p><strong>Key Features:</strong> Procedural level generation, Optimized performance, Dynamic entity placement</p>
+                    <p><strong>Challenges:</strong> Balancing randomization with gameplay balance, Performance optimization</p>
+                    <a href="#projects" class="btn back-to-projects">Back to Projects</a>
+                </div>
+                <div class="project-media">
+                    <h3>Project Media</h3>
+                    <div class="image-grid">
+                    <img src="images/MobileApp Development.png" alt="MobDev" id="mobdev-image">
+                    <img src="images/InGame.png" alt="InGame" id="ingame-image">
+                    <img src="images/Monster Assets.png" alt="Monster Assets" id="monster-image">
+                    <img src="images/Algorithm Used in App.png" alt="Algo" id="algo-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>Feel free to reach out!</p>
+            <div class="contact-info">
+                <a href="mailto:anvic.chua@gmail.com" class="btn">Email Me</a>
+                <a href="www.linkedin.com/in/anvic-delossantos-96769634a" class="btn" target="_blank">LinkedIn</a>
+                <a href="https://github.com/anvicdelossantos" class="btn" target="_blank">GitHub</a>
+                <p>Phone: +63 917 142 6094</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023. All rights reserved.</p>
+    </footer>
+
+    <div id="image-modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modal-image">
+    </div>
+
+    <button id="back-to-top" class="back-to-top-btn">↑ Back to Top</button>
+</body>
+</html>
