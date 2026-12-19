@@ -1,165 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anvic - Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Anvic C. Delos Santos</title>
+<meta name="description" content="Portfolio of Anvic Delos Santos: AI, Software Engineering, UI/UX design and Game Development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <nav>
-            <a href="#" class="logo">Portfolio</a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="progress"></div>
+<div id="glow"></div>
 
-    <section id="hero">
-        <div class="hero-container">
-            <div class="hero-image">
-                <img src="images/1x1.png" alt="Anvic's Photo" id="profile-image">
-            </div>
-            <div class="hero-content">
-                <h1>Welcome to My Portfolio</h1>
-                <a href="#projects" class="btn">View My Work</a>
-            </div>
-        </div>
-    </section>
+<header id="site-header">
+  <nav>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-    <section id="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <p>Hi! I'm Anvic. I'm a 4th-year Computer Science student at FEU Alabang who enjoys the challenge of transforming concepts into tangible solutions. I'm deeply passionate about coding foundations and theories—tackling both simple and complex challenges—and I use that knowledge to explore my other interests, including meticulous UI/UX design and immersive Game Development. Ultimately, my goal is to build practical software and concepts that will be real-world solutions to real-world problems.</p>
-        </div>
-    </section>
-
-    <section id="projects">
-        <div class="container">
-            <h2>Projects I Worked On</h2>
-            <div class="project-grid">
-                <div class="project-card">
-                    <h3>ThrowAway</h3>
-                    <p>A smart waste segregation system utilizing CNN and YOLOv8 for real-time object classification and detection, successfully integrated into a custom conveyor belt mechanism.</p>
-                    <a href="#" class="btn">View Project</a>
-                </div>
-                <div class="project-card">
-                    <h3>Bookbound</h3>
-                    <p>A conceptualized and prototyped a subscription-based platform designed to promote local literature and academic resources, emphasizing accessibility and seamless UI/UX design.</p>
-                    <a href="#" class="btn">View Project</a>
-                </div>
-                <div class="project-card">
-                    <h3>Hysteria</h3>
-                    <p>A mobile game developed in Unity featuring procedural level generation powered by the Fisher-Yates algorithm, focused on optimized performance and efficient entity randomization.</p>
-                    <a href="#" class="btn">View Project</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="throwaway-details" class="project-details">
-        <div class="container">
-            <div class="project-content">
-                <div class="project-info">
-                    <h3>ThrowAway - Smart Waste Segregation System</h3>
-                    <p><strong>Overview:</strong> A smart waste segregation system utilizing CNN and YOLOv8 for real-time object classification and detection, successfully integrated into a custom conveyor belt mechanism.</p>
-                    <p><strong>Technologies Used:</strong> Python, PyTorch, YOLOv8, Arduino</p>
-                    <p><strong>Key Features:</strong> Real-time waste classification, Automated sorting mechanism, High accuracy classification</p>
-                    <p><strong>Challenges:</strong> Implementing a waste segregation system into a conveyor belt</p>
-                    <a href="#projects" class="btn back-to-projects">Back to Projects</a>
-                </div>
-                <div class="project-media">
-                    <h3>Project Media</h3>
-                    <div class="image-grid">
-                        <img src="images/Dashboard.png" alt="Main Dashboard" id="maindashboard-image">
-                        <img src="images/CNN Training.png" alt="CNN Training" id="cnntraining-image">
-                        <img src="images/Live Dashboard.png" alt="Live Dashboard" id="livedashboard-image">
-                        <img src="images/Working.png" alt="Working" id="working-image">
-                    </div>
-                    <p><a href="https://www.youtube.com/watch?v=jDZmFPpwzVI" target="_blank" class="btn">Watch the ThrowAway Project Video</a></p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="bookbound-details" class="project-details">
-        <div class="container">
-            <div class="project-content">
-                <div class="project-info">
-                    <h3>Bookbound - Subscription-Based Platform</h3>
-                    <p><strong>Overview:</strong> A conceptualized and prototyped a subscription-based platform designed to promote local literature and academic resources, emphasizing accessibility and seamless UI/UX design.</p>
-                    <p><strong>Technologies Used:</strong> Figma</p>
-                    <p><strong>Key Features:</strong> Subscription management, Local content promotion, User-friendly interface</p>
-                    <p><strong>Challenges:</strong> Designing intuitive UI/UX, Implementing payment integration</p>
-                    <a href="#projects" class="btn back-to-projects">Back to Projects</a>
-                </div>
-                <div class="project-media">
-                    <h3>Project Media</h3>
-                    <div class="image-grid">
-                        <img src="images/Bookbound Main Menu.png" alt="Main Menu" id="mainmenu-image">
-                        <img src="images/Academic.png" alt="Acads" id="academic-image">
-                        <img src="images/Local Lit.png" alt="Local Lit" id="locallit-image">
-                        <img src="images/Audiobook Feature.png" alt="Audio" id="audiobook-image">
-                    </div>
-                    <p><a href="https://www.youtube.com/watch?v=Rm9r76j5BZU" target="_blank" class="btn">Watch the Bookbound Project Video</a></p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="hysteria-details" class="project-details">
-        <div class="container">
-            <div class="project-content">
-                <div class="project-info">
-                    <h3>Hysteria - Mobile Game</h3>
-                    <p><strong>Overview:</strong> A mobile game developed in Unity featuring procedural level generation powered by the Fisher-Yates algorithm, focused on optimized performance and efficient entity randomization.</p>
-                    <p><strong>Technologies Used:</strong> Unity, C#, Fisher-Yates Algorithm</p>
-                    <p><strong>Key Features:</strong> Procedural level generation, Optimized performance, Dynamic entity placement</p>
-                    <p><strong>Challenges:</strong> Balancing randomization with gameplay balance, Performance optimization</p>
-                    <a href="#projects" class="btn back-to-projects">Back to Projects</a>
-                </div>
-                <div class="project-media">
-                    <h3>Project Media</h3>
-                    <div class="image-grid">
-                    <img src="images/MobileApp Development.png" alt="MobDev" id="mobdev-image">
-                    <img src="images/InGame.png" alt="InGame" id="ingame-image">
-                    <img src="images/Monster Assets.png" alt="Monster Assets" id="monster-image">
-                    <img src="images/Algorithm Used in App.png" alt="Algo" id="algo-image">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact">
-        <div class="container">
-            <h2>Contact Me</h2>
-            <p>Feel free to reach out!</p>
-            <div class="contact-info">
-                <a href="mailto:anvic.chua@gmail.com" class="btn">Email Me</a>
-                <a href="www.linkedin.com/in/anvic-delossantos-96769634a" class="btn" target="_blank">LinkedIn</a>
-                <a href="https://github.com/anvicdelossantos" class="btn" target="_blank">GitHub</a>
-                <p>Phone: +63 917 142 6094</p>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2023. All rights reserved.</p>
-    </footer>
-
-    <div id="image-modal" class="modal">
-        <span class="close">&times;</span>
-        <img class="modal-content" id="modal-image">
+<main>
+<section id="hero">
+  <div class="container hero-grid">
+    <div class="hero-image reveal">
+      <div class="frame">
+        <img src="images/1x1.png" alt="Anvic's photo" id="profile-image">
+        <span class="hud" id="hud">x:000 y:000</span>
+        <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      </div>
     </div>
+    <div class="hero-content">
+      <p class="eyebrow reveal">// Computer Science · FEU Alabang</p>
+      <h1><span class="line"><span>Hi, I'm</span></span> <span class="line"><span class="accent">Anvic.</span></span></h1>
+      <p class="typing reveal">I build <span id="typed"></span><span class="caret"></span></p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn magnetic">View my work</a>
+        <a href="#contact" class="btn ghost magnetic">Get in touch</a>
+      </div>
+    </div>
+  </div>
+  <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+</section>
 
-    <button id="back-to-top" class="back-to-top-btn">↑ Back to Top</button>
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Python</span><span>Java</span><span>C++</span><span>Kotlin</span><span>JavaScript</span><span>HTML / CSS</span><span>Unity</span><span>Figma</span><span>YOLOv8</span><span>PyTorch</span><span>FastAPI</span><span>SQLite</span>
+    <span>Python</span><span>Java</span><span>C++</span><span>Kotlin</span><span>JavaScript</span><span>HTML / CSS</span><span>Unity</span><span>Figma</span><span>YOLOv8</span><span>PyTorch</span><span>FastAPI</span><span>SQLite</span>
+  </div>
+</div>
+
+<section id="about">
+  <div class="container narrow">
+    <h2 class="reveal"><small>01</small> About me</h2>
+    <p class="reveal">Hi! I'm Anvic, a Computer Science graduate (Software Engineering) from FEU Alabang, based in Cavite. I like turning ideas into working software, and I care as much about how it feels to use as how it runs.</p>
+    <p class="reveal">This year I worked as an AI intern at Lamina Studios, where my capstone projects included a local media-processing app for road object detection (Flask, OpenCV, TensorFlow) and a logistics intelligence system built on FastAPI, an ML risk model and n8n automation. Alongside that, my own projects span computer vision (ThrowAway), a personal AI assistant (Project M.R.V.N.), a task planner (Planhour), UI/UX design (Bookbound) and game development (Hysteria).</p>
+    <p class="reveal">Ultimately, my goal is to build practical software that offers real-world solutions to real-world problems.</p>
+    <div class="glance">
+      <div class="reveal"><span>Education</span><strong>BS Computer Science</strong><em>Software Engineering · FEU Alabang · 2026</em></div>
+      <div class="reveal"><span>Experience</span><strong>AI Intern</strong><em>Lamina Studios · Jan–Jul 2026</em></div>
+      <div class="reveal"><span>Focus</span><strong>AI and Software Engineering</strong><em>Web Apps · UI/UX · Game Dev</em></div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="container">
+    <h2 class="reveal"><small>02</small> Certifications</h2>
+    <div class="cert-grid">
+      <article class="cert-card reveal">
+        <img src="images/Certification/Python.png" alt="IT Specialist certificate: Python" loading="lazy">
+        <div class="cert-body">
+          <span class="tag">Programming</span>
+          <h3>Python</h3>
+          <span class="cert-meta">IT Specialist · Certiport, a Pearson VUE business</span>
+          <span class="cert-meta">Awarded June 15, 2024</span>
+          <a class="cert-link" href="https://www.credly.com/badges/95e7747e-4dab-41fb-8d2c-e834288fd759/public_url" target="_blank" rel="noopener">Verify credential ↗</a>
+        </div>
+      </article>
+      <article class="cert-card reveal">
+        <img src="images/Certification/Java.png" alt="IT Specialist certificate: Java" loading="lazy">
+        <div class="cert-body">
+          <span class="tag">Programming</span>
+          <h3>Java</h3>
+          <span class="cert-meta">IT Specialist · Certiport, a Pearson VUE business</span>
+          <span class="cert-meta">Awarded November 18, 2023</span>
+          <a class="cert-link" href="https://www.credly.com/badges/38683f77-6986-4d7a-addf-2f2bdd0ed70e/public_url" target="_blank" rel="noopener">Verify credential ↗</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <h2 class="reveal"><small>03</small> Projects</h2>
+  </div>
+</section>
+
+<div id="showcase">
+<section id="mrvn-details" class="project-details">
+  <div class="container project-content">
+    <div class="project-info reveal">
+      <span class="tag">AI Agent</span>
+      <h3>Project M.R.V.N. — Personal AI Assistant</h3>
+      <p><strong>Overview:</strong> A personal assistant that runs locally on my machine. It understands plain-language requests like "move my 3pm to tomorrow", then manages tasks and reminders, reads and flags Gmail, and remembers facts about me over time.</p>
+      <p><strong>Technologies:</strong> Python, FastAPI, Google Gemini (function calling), SQLite, Gmail API, Telegram Bot API, PyQt6</p>
+      <p><strong>Key features:</strong> Natural-language tasks and reminders, desktop and Telegram notifications, persistent memory, Gmail triage, proactive pattern detection that only acts after I confirm it</p>
+      <p><strong>Challenges:</strong> Resolving relative times and ambiguous references reliably, making destructive actions safe (email deletion needs a two-step, expiring confirmation), handling API quota limits with retries, and keeping the agent core separate from its clients so a phone app can plug in later</p>
+    </div>
+    <div class="project-media reveal">
+      <h3>Project Media</h3>
+      <div class="image-grid">
+        <img src="images/MRVN/Desktop_Chat.png" alt="Desktop Chat" loading="lazy">
+        <img src="images/MRVN/Telegram_Reminder.png" alt="Telegram Reminder" loading="lazy">
+        <img src="images/MRVN/Google_Calendar.png" alt="Google Calendar" loading="lazy">
+        <img src="images/MRVN/architecture.svg" alt="Project M.R.V.N. architecture diagram" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="planhour-details" class="project-details">
+  <div class="container project-content">
+    <div class="project-info reveal">
+      <span class="tag">Web / Desktop App</span>
+      <h3>Planhour — Task Planner</h3>
+      <p><strong>Overview:</strong> A task and deadline planner that runs in the browser or as a packaged desktop app. It combines a dashboard, calendar and activity tracking with reminders you can set in minutes, hours or days before a deadline.</p>
+      <p><strong>Technologies:</strong> Python, FastAPI, SQLite (aiosqlite), vanilla JavaScript, JWT auth, pywebview, PyInstaller</p>
+      <p><strong>Key features:</strong> Dashboard with stats and streaks, calendar view, activity heatmap, flexible reminders, notification panel and desktop toasts, guest mode, dark mode</p>
+      <p><strong>Challenges:</strong> Moving the reminder check to a background server loop so alerts don't depend on an open tab, migrating the database safely between versions, and packaging everything into a desktop .exe with a writable per-user data folder</p>
+    </div>
+    <div class="project-media reveal">
+      <h3>Project Media</h3>
+      <div class="image-grid">
+        <img src="images/Planhour/Dashboard.png" alt="Main Dashboard" loading="lazy">
+        <img src="images/Planhour/Calendar.png" alt="Calendar" loading="lazy">
+        <img src="images/Planhour/Activity_Heatmap.png" alt="Activity Heatmap" loading="lazy">
+        <img src="images/Planhour/Reminders.png" alt="Reminders" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="throwaway-details" class="project-details">
+  <div class="container project-content">
+    <div class="project-info reveal">
+      <span class="tag">Computer Vision</span>
+      <h3>ThrowAway — Smart Waste Segregation System</h3>
+      <p><strong>Overview:</strong> A smart waste segregation system utilizing CNN and YOLOv8 for real-time object classification and detection, successfully integrated into a custom conveyor belt mechanism. College Thesis</p>
+      <p><strong>Technologies:</strong> Python, PyTorch, YOLOv8, Arduino</p>
+      <p><strong>Key features:</strong> Real-time waste classification, automated sorting mechanism, high accuracy classification</p>
+      <p><strong>Challenges:</strong> Implementing a waste segregation system into a conveyor belt</p>
+    </div>
+    <div class="project-media reveal">
+      <h3>Project Media</h3>
+      <div class="image-grid">
+        <img src="images/ThrowAway/Dashboard.png" alt="Main Dashboard" loading="lazy">
+        <img src="images/ThrowAway/CNN Training.png" alt="CNN Training" loading="lazy">
+        <img src="images/ThrowAway/Live Dashboard.png" alt="Live Dashboard" loading="lazy">
+        <img src="images/ThrowAway/Working.png" alt="Working prototype" loading="lazy">
+      </div>
+      <a href="https://www.youtube.com/watch?v=jDZmFPpwzVI" target="_blank" rel="noopener" class="btn">Watch the video ↗</a>
+    </div>
+  </div>
+</section>
+
+<section id="bookbound-details" class="project-details">
+  <div class="container project-content">
+    <div class="project-info reveal">
+      <span class="tag">UI / UX</span>
+      <h3>Bookbound — Subscription-Based Platform</h3>
+      <p><strong>Overview:</strong> A conceptualized and prototyped subscription-based platform designed to promote local literature and academic resources, emphasizing accessibility and seamless UI/UX design for Design Thinking Course.</p>
+      <p><strong>Technologies:</strong> Figma</p>
+      <p><strong>Key features:</strong> Subscription management, local content promotion, user-friendly interface</p>
+      <p><strong>Challenges:</strong> Designing intuitive UI/UX, implementing payment integration</p>
+    </div>
+    <div class="project-media reveal">
+      <h3>Project Media</h3>
+      <div class="image-grid">
+        <img src="images/Bookbound/Bookbound Main Menu.png" alt="Main Menu" loading="lazy">
+        <img src="images/Bookbound/Academic.png" alt="Academic resources" loading="lazy">
+        <img src="images/Bookbound/Local Lit.png" alt="Local literature" loading="lazy">
+        <img src="images/Bookbound/Audiobook Feature.png" alt="Audiobook feature" loading="lazy">
+      </div>
+      <a href="https://www.youtube.com/watch?v=Rm9r76j5BZU" target="_blank" rel="noopener" class="btn">Watch the video ↗</a>
+    </div>
+  </div>
+</section>
+
+<section id="hysteria-details" class="project-details">
+  <div class="container project-content">
+    <div class="project-info reveal">
+      <span class="tag">Game Dev</span>
+      <h3>Hysteria — Mobile Game</h3>
+      <p><strong>Overview:</strong> A mobile game developed in Unity featuring procedural level generation powered by the Fisher-Yates algorithm, focused on optimized performance and efficient entity randomization for Mobile App Development course.</p>
+      <p><strong>Technologies:</strong> Unity, C#, Fisher-Yates algorithm</p>
+      <p><strong>Key features:</strong> Procedural level generation, optimized performance, dynamic entity placement</p>
+      <p><strong>Challenges:</strong> Balancing randomization with gameplay, performance optimization</p>
+    </div>
+    <div class="project-media reveal">
+      <h3>Project Media</h3>
+      <div class="image-grid">
+        <img src="images/Hysteria/MobileApp Development.png" alt="Mobile app development" loading="lazy">
+        <img src="images/Hysteria/InGame.png" alt="In-game screenshot" loading="lazy">
+        <img src="images/Hysteria/Monster Assets.png" alt="Monster assets" loading="lazy">
+        <img src="images/Hysteria/Algorithm Used in App.png" alt="Algorithm used in the app" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<section id="contact">
+  <div class="container narrow">
+    <h2 class="reveal"><small>04</small> Contact me</h2>
+    <p class="reveal">Feel free to reach out!</p>
+    <div class="contact-info reveal">
+      <a href="mailto:anvic.chua@gmail.com" class="btn magnetic">Email me</a>
+      <a href="https://www.linkedin.com/in/anvic-delossantos-96769634a" class="btn ghost magnetic" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/anvicdelossantos" class="btn ghost magnetic" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="phone reveal">+63 906 502 2956</p>
+  </div>
+</section>
+</main>
+
+<footer><p>&copy; <span id="year">2026</span> Anvic Delos Santos. All rights reserved.</p></footer>
+
+<div id="image-modal" class="modal" aria-hidden="true">
+  <button class="close" aria-label="Close">&times;</button>
+  <button class="nav prev" aria-label="Previous">‹</button>
+  <figure><img id="modal-image" alt=""><figcaption id="modal-caption"></figcaption></figure>
+  <button class="nav next" aria-label="Next">›</button>
+</div>
+<button id="back-to-top" class="back-to-top-btn" aria-label="Back to top">↑</button>
 </body>
 </html>

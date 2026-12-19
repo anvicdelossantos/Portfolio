@@ -1,11 +1,15 @@
-# My Portfolio
+# Anvic's Portfolio
 
 A personal portfolio website showcasing my journey as a 4th-year Computer Science student at FEU Alabang. This site highlights my passion for coding, UI/UX design, and game development, featuring projects that aim to solve real-world problems.
 
 ## Table of Contents
 - [About](#about)
+- [Features](#features)
+- [Technologies Used](#technologies-used)
+- [Setup and Installation](#setup-and-installation)
 - [Projects](#projects)
 - [Contact](#contact)
+- [License](#license)
 
 ## About
 Hi! I'm Anvic. I'm a 4th-year Computer Science student at FEU Alabang who enjoys the challenge of transforming concepts into tangible solutions. I'm deeply passionate about coding foundations and theories—tackling both simple and complex challenges—and I use that knowledge to explore my other interests, including meticulous UI/UX design and immersive Game Development. Ultimately, my goal is to build practical software and concepts that will be real-world solutions to real-world problems.
